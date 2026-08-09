@@ -4,6 +4,7 @@
 [![OpenReview](https://img.shields.io/badge/OpenReview-PTReuOwsXz-b31b1b.svg)](https://openreview.net/forum?id=PTReuOwsXz)
 [![Paper (PDF)](https://img.shields.io/badge/Paper-PDF-green.svg)](./A_Survey_on_Efficient_Protein_Language_Models.pdf)
 [![License](https://img.shields.io/badge/License-see%20LICENSE-lightgrey.svg)](./LICENSE)
+[![Developed with](https://img.shields.io/badge/Developed%20with-ATWZ-6f42c1.svg)](https://github.com/SR-A-W/agent-team-work-zone)
 
 This repository is the companion resource hub for our survey **“A Survey on Efficient Protein Language Models”**, published in *Transactions on Machine Learning Research* (TMLR), 2026. It collects the survey figures, a curated reading list of the key papers we review, and versioned releases of the survey itself. **The repository is actively maintained — updated versions of the survey will be posted here.**
 
