@@ -25,7 +25,7 @@ Authors of the survey (TMLR version).
 Maintainers and contributors to this repository and the survey's subsequent version updates.
 
 - **Shouren Wang** ([sxw992@case.edu](mailto:sxw992@case.edu))
-- **Jessica Wang** ([sxw992@case.edu](jessie.yw891@gmail.com))
+- **Jessica Wang** ([jessie.yw891@gmail.com](jessie.yw891@gmail.com))
 
 
 Contributions are welcome via issues and pull requests.
