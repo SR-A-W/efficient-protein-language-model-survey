@@ -20,11 +20,13 @@ Authors of the survey (TMLR version).
 
 <sup>1</sup> Case Western Reserve University &nbsp;·&nbsp; <sup>2</sup> Chai Discovery &nbsp;·&nbsp; <sup>3</sup> Cleveland Clinic
 
-### Maintainers
+### Maintainers & Contributors
 
-Maintain this repository and the survey's subsequent version updates.
+Maintainers and contributors to this repository and the survey's subsequent version updates.
 
 - **Shouren Wang** ([sxw992@case.edu](mailto:sxw992@case.edu))
+- **Jessica Wang** ([sxw992@case.edu](jessie.yw891@gmail.com))
+
 
 Contributions are welcome via issues and pull requests.
 
